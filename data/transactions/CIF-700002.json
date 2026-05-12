@@ -1,0 +1,97 @@
+{
+  "_comment": "Synthetic transaction history — suspicious wires to high-risk jurisdiction. Entity has historical domestic-only check + ACH activity. Recent month shows a sudden burst of round-dollar wires to a Cyprus-based shell company in a FATF watch-listed jurisdiction.",
+  "customer_id": "CIF-700002",
+  "account_id": "ACCT-CIF-700002-OPS",
+  "transactions": [
+    {
+      "txn_id": "T-2026-200801",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "check_deposit",
+      "amount_usd": 18250.00,
+      "posted_date": "2026-04-02",
+      "description": "Check deposit — Midwest Freight Brokers Inc — invoice #4421",
+      "branch": "Northshore Industrial Branch",
+      "flagged_by_rules": []
+    },
+    {
+      "txn_id": "T-2026-200802",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "check_deposit",
+      "amount_usd": 22400.00,
+      "posted_date": "2026-04-03",
+      "description": "Check deposit — Continental Trucking LLC — invoice #4422",
+      "branch": "Northshore Industrial Branch",
+      "flagged_by_rules": []
+    },
+    {
+      "txn_id": "T-2026-201007",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 50000.00,
+      "posted_date": "2026-04-15",
+      "description": "Outbound wire",
+      "counterparty_name": "Helia Holdings Ltd",
+      "counterparty_account": "CY-21-005-0000-0000-0145-8821",
+      "counterparty_bank": "Mediterranean Commercial Bank — Limassol",
+      "counterparty_country": "Cyprus",
+      "wire_purpose": "consulting services",
+      "flagged_by_rules": ["WIRE-INTL-FATF-001", "WIRE-ROUND-DOLLAR-001"]
+    },
+    {
+      "txn_id": "T-2026-201088",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 75000.00,
+      "posted_date": "2026-04-22",
+      "description": "Outbound wire",
+      "counterparty_name": "Helia Holdings Ltd",
+      "counterparty_account": "CY-21-005-0000-0000-0145-8821",
+      "counterparty_bank": "Mediterranean Commercial Bank — Limassol",
+      "counterparty_country": "Cyprus",
+      "wire_purpose": "services rendered",
+      "flagged_by_rules": ["WIRE-INTL-FATF-001", "WIRE-ROUND-DOLLAR-001", "WIRE-REPEAT-BENE-001"]
+    },
+    {
+      "txn_id": "T-2026-201142",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 100000.00,
+      "posted_date": "2026-04-29",
+      "description": "Outbound wire",
+      "counterparty_name": "Helia Holdings Ltd",
+      "counterparty_account": "CY-21-005-0000-0000-0145-8821",
+      "counterparty_bank": "Mediterranean Commercial Bank — Limassol",
+      "counterparty_country": "Cyprus",
+      "wire_purpose": "advisory fee",
+      "flagged_by_rules": ["WIRE-INTL-FATF-001", "WIRE-ROUND-DOLLAR-001", "WIRE-REPEAT-BENE-001"]
+    },
+    {
+      "txn_id": "T-2026-200555",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "ach_debit",
+      "amount_usd": 9842.11,
+      "posted_date": "2026-04-15",
+      "description": "ACH debit — PAYROLL — Cascadia Logistics Partners",
+      "flagged_by_rules": []
+    },
+    {
+      "txn_id": "T-2026-200980",
+      "customer_id": "CIF-700002",
+      "account_id": "ACCT-CIF-700002-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 4250.00,
+      "posted_date": "2026-04-11",
+      "description": "Outbound wire — fuel card vendor",
+      "counterparty_name": "FleetEdge Fuel Solutions",
+      "counterparty_country": "United States",
+      "wire_purpose": "fleet fuel — April",
+      "flagged_by_rules": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_comment": "Synthetic customer profile. Entity customer with suspicious wire pattern to high-risk jurisdiction.",
+  "customer_id": "CIF-700002",
+  "customer_type": "entity",
+  "name": "Cascadia Logistics Partners LLC",
+  "legal_name": "Cascadia Logistics Partners, LLC",
+  "date_of_birth": null,
+  "tax_id": "98-7654321",
+  "address": "1100 Industrial Park Dr Ste 220, Northshore, IL",
+  "country_of_citizenship": null,
+  "country_of_residence": "United States",
+  "occupation": null,
+  "business_type": "Freight forwarding / domestic logistics (NAICS 488510)",
+  "annual_revenue_usd": 1800000.00,
+  "expected_activity": "Domestic-only freight forwarding. Weekly check deposits from US trucking customers; payroll ACH out; routine US-based wire activity. No international wire activity expected based on stated business model.",
+  "account_open_date": "2019-02-22",
+  "primary_branch": "Northshore Industrial Branch",
+  "risk_rating": "medium",
+  "risk_rating_rationale": "Medium per BSA risk methodology — entity customer with stated domestic activity; routine medium-volume operating account.",
+  "is_pep": false,
+  "is_high_risk_industry": false,
+  "is_high_risk_jurisdiction": false,
+  "beneficial_owners": [
+    {
+      "name": "James R. Calderon",
+      "ownership_percent": 51.0,
+      "role": "Managing Member",
+      "country": "United States",
+      "is_pep": false
+    },
+    {
+      "name": "Olena Marchenko",
+      "ownership_percent": 49.0,
+      "role": "Member",
+      "country": "Cyprus",
+      "is_pep": false
+    }
+  ],
+  "prior_sar_count": 0,
+  "prior_ctr_count": 0,
+  "prior_sar_ids": []
+}

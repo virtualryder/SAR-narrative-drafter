@@ -1,0 +1,50 @@
+{
+  "_comment": "Pre-built AML alerts that map to each demo scenario. Loadable from the Streamlit UI.",
+  "samples": [
+    {
+      "id": "alert_structuring",
+      "label": "Structuring — multiple sub-$10K cash deposits across branches",
+      "alert": {
+        "alert_id": "ALERT-2026-04812",
+        "customer_id": "CIF-700001",
+        "rule_ids": ["STRUCT-CASH-001"],
+        "description": "Customer made 9 cash deposits between $9,500 and $9,950 across 3 branches over 7 business days, aggregating ~$87,400. Activity inconsistent with customer's W-2 expected pattern. Teller note on 2026-04-13 records customer inquiring about 'paperwork' for a deposit. Teller note on 2026-04-15 records customer reducing deposit amount after CTR was mentioned.",
+        "window_start": "2026-04-01",
+        "window_end": "2026-04-30",
+        "analyst_assigned": "L. Park, AML Investigations",
+        "priority": "high"
+      },
+      "expected_outcome": "Strong STRUCTURING typology match. Multiple indicators present (STRUCT-IND-01, IND-03, IND-04, IND-06, IND-07). Agent drafts SAR narrative citing each cash deposit with branch/date/amount. Final approval HITL → analyst downloads FinCEN narrative + .docx case file."
+    },
+    {
+      "id": "alert_wires_high_risk",
+      "label": "Suspicious wires — round-dollar to Cyprus (adverse media hit)",
+      "alert": {
+        "alert_id": "ALERT-2026-05129",
+        "customer_id": "CIF-700002",
+        "rule_ids": ["WIRE-INTL-FATF-001", "WIRE-REPEAT-BENE-001", "WIRE-ROUND-DOLLAR-001"],
+        "description": "Domestic-only freight forwarding customer sent three round-dollar outbound wires totaling $225,000 to Helia Holdings Ltd (Cyprus) over 14 days, with vague 'consulting' and 'advisory fee' purposes. No supporting invoices on file. Beneficiary appears in adverse media tied to sanctions-evasion reporting (OCCRP). Activity is inconsistent with customer's KYC-stated domestic-only business model.",
+        "window_start": "2026-04-01",
+        "window_end": "2026-04-30",
+        "analyst_assigned": "L. Park, AML Investigations",
+        "priority": "high"
+      },
+      "expected_outcome": "Strong WIRE_HIGH_RISK_JURISDICTION match. Indicators WIRE-IND-01, IND-02, IND-04, IND-06, IND-07. Agent drafts narrative citing each wire with date/amount/counterparty + the adverse-media hit on Helia Holdings."
+    },
+    {
+      "id": "alert_tbml",
+      "label": "Trade-based money laundering — invoice/BOL mismatch + multiple third-party payers",
+      "alert": {
+        "alert_id": "ALERT-2026-05421",
+        "customer_id": "CIF-700003",
+        "rule_ids": ["TBML-MULTIPLE-PAYERS-001", "TBML-INVOICE-MISMATCH-001"],
+        "description": "Wholesale electronics customer received three inbound wires totaling $370,000 from three unrelated counterparties (Singapore, UAE, BVI) for a single invoice (INV-2026-0177), then wired $360,000 to its Hong Kong supplier for that invoice. The associated bill of lading (BOL-HK-LAX-99821) declares 200 units at $180 unit value — total declared $36,000. Supplier payment was 10× the declared shipment value, and the Hong Kong supplier appears in adverse media for invoice-mismatch laundering. Trade volume inconsistent with customer's $250K monthly KYC-stated activity.",
+        "window_start": "2026-04-01",
+        "window_end": "2026-04-30",
+        "analyst_assigned": "L. Park, AML Investigations",
+        "priority": "high"
+      },
+      "expected_outcome": "Strong TBML match. Indicators TBML-IND-01 (10x invoice/BOL variance), TBML-IND-02 (multiple third-party payers), TBML-IND-07 (volume inconsistent with KYC). Adverse media on supplier. Agent drafts narrative citing the BOL declared value, each inbound wire, the outbound supplier wire, and the adverse-media hit."
+    }
+  ]
+}

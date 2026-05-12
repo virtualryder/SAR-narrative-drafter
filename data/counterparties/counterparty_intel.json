@@ -1,0 +1,88 @@
+{
+  "_comment": "Mocked counterparty intelligence — what the sanctions screen and adverse-media tool returns. In production this would be Refinitiv World-Check / Dow Jones Risk / LexisNexis Bridger / etc.",
+  "counterparties": [
+    {
+      "name": "Helia Holdings Ltd",
+      "country": "Cyprus",
+      "sanctions": {
+        "matched": false,
+        "match_list": [],
+        "match_strength": "none",
+        "is_pep": false,
+        "notes": "No direct OFAC SDN / EU consolidated / UN 1267 hit. Cyprus is on the FATF list of jurisdictions under enhanced monitoring at the time of investigation."
+      },
+      "adverse_media": [
+        {
+          "headline": "Limassol shell-company network featured in OCCRP investigation into sanctioned-asset movement",
+          "source": "OCCRP — Organized Crime and Corruption Reporting Project (paraphrased; synthetic)",
+          "date": "2026-02-18",
+          "category": "sanctions_evasion",
+          "relevance": "high"
+        },
+        {
+          "headline": "Cyprus regulator opens administrative review of fiduciary services tied to Helia Holdings",
+          "source": "Cyprus Mail (synthetic citation)",
+          "date": "2026-03-09",
+          "category": "other_negative",
+          "relevance": "medium"
+        }
+      ]
+    },
+    {
+      "name": "Eastern Pacific Electronics HK Ltd",
+      "country": "Hong Kong",
+      "sanctions": {
+        "matched": false,
+        "match_list": [],
+        "match_strength": "none",
+        "is_pep": false,
+        "notes": "No direct list hit."
+      },
+      "adverse_media": [
+        {
+          "headline": "Hong Kong trade-finance firm cited in invoice-mismatch laundering case",
+          "source": "South China Morning Post (synthetic)",
+          "date": "2025-11-22",
+          "category": "fraud",
+          "relevance": "high"
+        }
+      ]
+    },
+    {
+      "name": "Boreas Trading FZE",
+      "country": "United Arab Emirates",
+      "sanctions": {
+        "matched": false,
+        "match_list": [],
+        "match_strength": "none",
+        "is_pep": false,
+        "notes": "No direct list hit. UAE free-trade-zone entity with limited public registry data."
+      },
+      "adverse_media": []
+    },
+    {
+      "name": "Aluria Holdings Group",
+      "country": "British Virgin Islands",
+      "sanctions": {
+        "matched": false,
+        "match_list": [],
+        "match_strength": "none",
+        "is_pep": false,
+        "notes": "No direct list hit. BVI entity; beneficial ownership opaque without ICIJ-style records search."
+      },
+      "adverse_media": []
+    },
+    {
+      "name": "Veritas Components Pte Ltd",
+      "country": "Singapore",
+      "sanctions": {
+        "matched": false,
+        "match_list": [],
+        "match_strength": "none",
+        "is_pep": false,
+        "notes": "No direct list hit. Singapore-registered electronics components reseller. Routine counterparty."
+      },
+      "adverse_media": []
+    }
+  ]
+}

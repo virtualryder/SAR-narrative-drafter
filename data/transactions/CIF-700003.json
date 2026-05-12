@@ -1,0 +1,99 @@
+{
+  "_comment": "Synthetic transaction history — trade-based money laundering scenario. Customer is an international electronics import/export business. A single shipment from a Hong Kong supplier was financed by THREE wires from THREE unrelated third parties, totaling far more than the bill-of-lading-implied fair value. Counterparty has adverse media for sanctions-evasion patterns.",
+  "customer_id": "CIF-700003",
+  "account_id": "ACCT-CIF-700003-OPS",
+  "transactions": [
+    {
+      "txn_id": "T-2026-300401",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_in",
+      "amount_usd": 95000.00,
+      "posted_date": "2026-04-04",
+      "description": "Inbound wire — invoice INV-2026-0177",
+      "counterparty_name": "Veritas Components Pte Ltd",
+      "counterparty_country": "Singapore",
+      "wire_purpose": "Payment INV-2026-0177 — consumer electronics shipment",
+      "flagged_by_rules": []
+    },
+    {
+      "txn_id": "T-2026-300402",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_in",
+      "amount_usd": 110000.00,
+      "posted_date": "2026-04-05",
+      "description": "Inbound wire — invoice INV-2026-0177",
+      "counterparty_name": "Boreas Trading FZE",
+      "counterparty_country": "United Arab Emirates",
+      "wire_purpose": "Payment INV-2026-0177 — consumer electronics shipment",
+      "flagged_by_rules": ["TBML-MULTIPLE-PAYERS-001"]
+    },
+    {
+      "txn_id": "T-2026-300403",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_in",
+      "amount_usd": 165000.00,
+      "posted_date": "2026-04-08",
+      "description": "Inbound wire — invoice INV-2026-0177",
+      "counterparty_name": "Aluria Holdings Group",
+      "counterparty_country": "British Virgin Islands",
+      "wire_purpose": "Payment INV-2026-0177 — consumer electronics shipment",
+      "flagged_by_rules": ["TBML-MULTIPLE-PAYERS-001", "WIRE-OFFSHORE-001"]
+    },
+    {
+      "txn_id": "T-2026-300405",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 360000.00,
+      "posted_date": "2026-04-12",
+      "description": "Outbound wire — invoice INV-2026-0177 supplier payment",
+      "counterparty_name": "Eastern Pacific Electronics HK Ltd",
+      "counterparty_country": "Hong Kong",
+      "wire_purpose": "Supplier payment INV-2026-0177 (BOL HK-LAX-99821) — 200 units consumer electronics",
+      "flagged_by_rules": ["TBML-INVOICE-MISMATCH-001"]
+    },
+    {
+      "txn_id": "T-2026-300100",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_in",
+      "amount_usd": 45000.00,
+      "posted_date": "2026-03-14",
+      "description": "Inbound wire — invoice INV-2026-0144",
+      "counterparty_name": "Veritas Components Pte Ltd",
+      "counterparty_country": "Singapore",
+      "wire_purpose": "Payment INV-2026-0144 — consumer electronics shipment",
+      "flagged_by_rules": []
+    },
+    {
+      "txn_id": "T-2026-300188",
+      "customer_id": "CIF-700003",
+      "account_id": "ACCT-CIF-700003-OPS",
+      "txn_type": "wire_out",
+      "amount_usd": 38000.00,
+      "posted_date": "2026-03-20",
+      "description": "Outbound wire — supplier payment INV-2026-0144",
+      "counterparty_name": "Eastern Pacific Electronics HK Ltd",
+      "counterparty_country": "Hong Kong",
+      "wire_purpose": "Supplier payment INV-2026-0144 — 60 units consumer electronics",
+      "flagged_by_rules": []
+    }
+  ],
+  "trade_documents": [
+    {
+      "doc_id": "BOL-HK-LAX-99821",
+      "doc_type": "bill_of_lading",
+      "linked_invoice": "INV-2026-0177",
+      "shipment_origin": "Hong Kong",
+      "shipment_destination": "Los Angeles, USA",
+      "unit_count": 200,
+      "unit_description": "Consumer-grade portable speakers, model EP-S320",
+      "declared_unit_value_usd": 180.00,
+      "declared_total_value_usd": 36000.00,
+      "notes": "BOL declared total of $36,000 — invoice paid to supplier was $360,000 (10× variance). Fair market unit value benchmarked at ~$175-$200 per unit on open wholesale markets."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "Synthetic customer profile. Trade-based money laundering scenario.",
+  "customer_id": "CIF-700003",
+  "customer_type": "entity",
+  "name": "Apex Global Trading Co",
+  "legal_name": "Apex Global Trading Co. LLC",
+  "date_of_birth": null,
+  "tax_id": "46-1122334",
+  "address": "750 Commerce Plaza Ste 405, Northshore, IL",
+  "country_of_citizenship": null,
+  "country_of_residence": "United States",
+  "occupation": null,
+  "business_type": "Wholesale electronics import / export (NAICS 423620)",
+  "annual_revenue_usd": 3200000.00,
+  "expected_activity": "International trade of consumer electronics. Inbound wires from foreign retail buyers; outbound wires for shipment financing and supplier payments. Monthly trade volume of approximately $250,000.",
+  "account_open_date": "2021-06-10",
+  "primary_branch": "Northshore Commerce Branch",
+  "risk_rating": "medium",
+  "risk_rating_rationale": "Medium per BSA risk methodology — entity engaged in international trade; standard trade finance customer.",
+  "is_pep": false,
+  "is_high_risk_industry": false,
+  "is_high_risk_jurisdiction": false,
+  "beneficial_owners": [
+    {
+      "name": "Rohan Subramanian",
+      "ownership_percent": 100.0,
+      "role": "Sole Member",
+      "country": "United States",
+      "is_pep": false
+    }
+  ],
+  "prior_sar_count": 0,
+  "prior_ctr_count": 1,
+  "prior_sar_ids": []
+}
